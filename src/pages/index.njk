@@ -1,200 +1,56 @@
 ---
-layout: base
+layout: false
 permalink: /index.html
-title: 'Satyarth | Frontend Developer Portfolio'
-description: 'Official portfolio of Satyarth. Frontend developer, Instagram satyarthaofficial.'
+title: 'Satyarth Dev'
+description: 'Satyarth Dev — web development portfolio, selected work and creative experiments.'
 ---
-
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Satyarth Dev</title>
+<meta name="description" content="Satyarth Dev — web development portfolio, selected work and creative experiments.">
+<meta name="theme-color" content="#090e1a">
+<link rel="canonical" href="https://satyarthdev.vercel.app/">
+<meta property="og:title" content="Satyarth Dev">
+<meta property="og:description" content="Web development portfolio and creative experiments.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://satyarthdev.vercel.app/">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="index,follow">
 <style>
-body {
-  margin: 0;
-  font-family: 'Segoe UI', sans-serif;
-  background: #0f172a;
-  color: white;
-  overflow-x: hidden;
-}
-
-/* HERO */
-.hero {
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-
-/* TEXT */
-h1 {
-  font-size: 60px;
-  background: linear-gradient(90deg, #38bdf8, #6366f1);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* TYPING */
-.typing {
-  font-size: 20px;
-  border-right: 2px solid;
-  white-space: nowrap;
-  overflow: hidden;
-  width: 0;
-  animation: typing 3s steps(30) forwards, blink .7s infinite;
-}
-
-@keyframes typing {
-  to { width: 260px; }
-}
-
-@keyframes blink {
-  50% { border-color: transparent; }
-}
-
-/* BUTTON */
-.btn {
-  margin-top: 20px;
-  padding: 12px 25px;
-  border-radius: 10px;
-  text-decoration: none;
-  color: white;
-  background: linear-gradient(90deg, #6366f1, #38bdf8);
-  transition: 0.3s;
-}
-
-.btn:hover {
-  transform: scale(1.1);
-}
-
-/* SECTION */
-.section {
-  padding: 70px 20px;
-  text-align: center;
-}
-
-/* CARDS */
-.card {
-  background: #1e293b;
-  padding: 20px;
-  margin: 15px;
-  border-radius: 12px;
-  display: inline-block;
-  width: 250px;
-  transition: 0.3s;
-}
-
-.card:hover {
-  transform: translateY(-10px);
-}
-
-/* SOCIAL */
-a {
-  color: #38bdf8;
-}
-
-/* RESPONSIVE */
-@media (max-width: 768px) {
-  h1 { font-size: 35px; }
-}
+:root{color-scheme:dark;--bg:#090e1a;--ink:#f4f7ff;--muted:#aebbd0;--line:#273449;--a:#8ce8df;--b:#9ab5ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 80% 5%,#172b49 0,transparent 38%),radial-gradient(ellipse at 5% 30%,#13283a 0,transparent 30%),var(--bg);color:var(--ink);overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid var(--a);outline-offset:5px}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#090e1aed;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
+nav{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.05em;font-size:22px}.dot{color:var(--a)}
+.navlinks{display:flex;gap:clamp(12px,3vw,28px);flex-wrap:wrap;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--a)}
+.hero{min-height: min(760px,84vh);display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding:90px 0}
+.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.18em;font-weight:700;color:var(--a)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(52px,9vw,108px);line-height:.99;letter-spacing:-.075em;margin:22px 0}.gradient{background:linear-gradient(115deg,#fff 10%,#9ab5ff 55%,#8ce8df);background-clip:text;-webkit-background-clip:text;color:transparent}
+.lead{font-size:clamp(18px,2.4vw,23px);color:var(--muted);max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 20px;border-radius:12px;font-weight:700;border:1px solid var(--line);transition:transform .2s,background .2s}.btn:hover{transform:translateY(-3px);background:#20344a}.primary{background:var(--a);border-color:var(--a);color:#092123}.primary:hover{background:#b6fff4}
+.visual{position:relative;display:grid;place-items:center;min-height:350px;isolation:isolate}.orbit{position:absolute;width:90%;aspect-ratio:1;border:1px solid #9ab5ff35;border-radius:50%;box-shadow:0 0 90px #4b8dff18,inset 0 0 60px #4b8dff12;animation:float 7s ease-in-out infinite}.orbit:before,.orbit:after{content:"";position:absolute;inset:12%;border:1px dashed #8ce8df44;border-radius:50%}.orbit:after{inset:24%;border-style:solid}.monogram{z-index:1;display:grid;place-items:center;width:52%;aspect-ratio:1;border:1px solid #b2dcff50;border-radius:28%;background:linear-gradient(145deg,#1b354f,#111d30);box-shadow:0 22px 80px #0008;font-size:clamp(60px,10vw,110px);font-weight:850;letter-spacing:-.12em;padding-right:.12em;color:#d9f8ff;transform:rotate(-7deg)}.tag{position:absolute;z-index:2;font:600 12px system-ui;letter-spacing:.07em;border:1px solid var(--line);background:#111f32;padding:9px 13px;border-radius:99px;color:var(--a)}.tag.one{top:15%;left:0}.tag.two{bottom:14%;right:0}
+section:not(.hero){padding:75px 0;border-top:1px solid #ffffff12}h2{font-size:clamp(32px,5vw,48px);letter-spacing:-.045em;margin:12px 0 18px;line-height:1.15}.muted{color:var(--muted);max-width:700px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:26px}.card{border:1px solid var(--line);background:linear-gradient(145deg,#172438ab,#0f1929cc);border-radius:20px;padding:26px;transition:border .2s,transform .2s}.card:hover{border-color:#8ce8df77;transform:translateY(-4px)}.card h3{font-size:22px;letter-spacing:-.025em;margin-bottom:8px}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.chip{border:1px solid #486077;color:#d7e7f7;border-radius:99px;padding:6px 12px;font-size:13px}.preview{min-height:180px;border:1px solid #354966;border-radius:12px;background:radial-gradient(ellipse at 90% 20%,#294360,transparent 55%),#0b1423;display:grid;place-items:center;text-align:center;margin-bottom:24px;padding:24px}.preview strong{font-size:36px;letter-spacing:-.06em}.preview small{display:block;color:var(--a);letter-spacing:.14em;text-transform:uppercase}.projectnote{margin-top:18px;color:var(--muted);font-size:14px}.social{display:flex;align-items:center;justify-content:space-between;gap:15px}.social svg{width:26px;height:26px;flex-shrink:0}.social span{display:block;color:var(--muted);font-size:14px}.social strong{font-size:21px}.social .arrow{color:var(--a);font-size:22px}footer{border-top:1px solid #ffffff12;padding:26px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.skip{position:absolute;left:10px;top:-100px;background:var(--a);color:#092123;padding:10px;z-index:20}.skip:focus{top:10px}
+@keyframes float{50%{transform:translateY(-12px)}}@media(max-width:720px){.hero{grid-template-columns:1fr;min-height:auto;padding:64px 0 40px;gap:18px}.visual{min-height:300px;width:min(360px,100%);margin:auto}.grid{grid-template-columns:1fr}nav{padding:12px 0;gap:8px}.navlinks{gap:14px}section:not(.hero){padding:50px 0}.card{padding:20px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
-
-<!-- HERO -->
-<div class="hero">
-  <h1>Hi, I'm Satyarth 🚀</h1>
-  <div class="typing"> Web Developer 💻</div>
-
-  <a href="#contact" class="btn">Contact Me</a>
-</div>
- <!-- 🔥 Surprise Button -->
-<div style="text-align:center; margin-top:40px;">
-  <button class="Surprise-btn" onclick="openPopup()">🔥 Surprise</button>
-</div>
-
-<!-- 🔥 Popup -->
-<div id="popup" class="popup">
-  <span class="close" onclick="closePopup()">✖</span>
-  <img src="https://i.ibb.co/pjq2n9W1/surprice.jpg" alt="Surprise Image">
-</div>
-
-<style>
-.subprice-btn {
-  padding: 14px 28px;
-  font-size: 20px;
-  border: none;
-  border-radius: 12px;
-  background: linear-gradient(45deg, #ff416c, #ff4b2b);
-  color: white;
-  cursor: pointer;
-  animation: pulse 1.2s infinite;
-}
-
-@keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(255,75,43, 0.7); }
-  70% { box-shadow: 0 0 0 20px rgba(255,75,43, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(255,75,43, 0); }
-}
-
-.popup {
-  display: none;
-  position: fixed;
-  z-index: 999;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0,0,0,0.8);
-  justify-content: center;
-  align-items: center;
-}
-
-.popup img {
-  max-width: 90%;
-  border-radius: 12px;
-}
-
-.close {
-  position: absolute;
-  top: 20px;
-  right: 30px;
-  font-size: 30px;
-  color: white;
-  cursor: pointer;
-}
-</style>
-
-<script>
-function openPopup() {
-  document.getElementById("popup").style.display = "flex";
-}
-function closePopup() {
-  document.getElementById("popup").style.display = "none";
-}
-</script>
-<!-- CONTACT -->
-<div id="contact" style="text-align:center; margin-top:60px;">
-  <h2>Contact Me 📩</h2>
-
-  <p>🎮 FF UID: <b>7244041074</b></p>
-
-  <p>📧 Email:
-    <a href="mailto:jodisbacktoera@gmail.com">jodisbacktoera@gmail.com</a>
-  </p>
-
-  <p>📱 Telegram:
-    <a href="https://t.me/Satyarthofficial" target="_blank">@Satyarthofficial</a>
-  </p>
-
-  <p>📸 Instagram:
-    <a href="https://instagram.com/xitleader" target="_blank">@satyarthofficial</a>
-  </p>
-
-  <p>▶️ YouTube:
-    <a href="https://www.youtube.com/@satyrthaofficial" target="_blank">@Satyarthofficial</a>
-  </p>
-
-  <p>📘 Facebook:
-    <a href="https://www.facebook.com/profile.php?id=61578257804990" target="_blank"@>Satyarthaofficial</a>
-  </p>
-
-  <p>❌ X:
-    <a href="https://x.com/satyartha_" target="_blank">@Satyrthofficial</a>
-  </p>
-</div>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#main">Satyarth<span class="dot">.</span>Dev</a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav></header>
+<main id="main" class="wrap">
+<section class="hero" aria-labelledby="hero-title"><div><div class="kicker">Personal portfolio / Web development</div><h1 id="hero-title"><span class="gradient">Satyarth Dev</span></h1><p class="lead">Exploring the web through thoughtful design, code and creative experiments.</p><div class="actions"><a class="btn primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a><a class="btn" href="#contact">Connect</a></div></div><div class="visual" aria-hidden="true"><div class="orbit"></div><div class="monogram">SD</div><span class="tag one">DESIGN</span><span class="tag two">&lt;/CODE&gt;</span></div></section>
+<section id="about"><div class="kicker">01 / About</div><h2>Building for the web.</h2><p class="muted">A space for web development, design ideas and experiments. This portfolio brings together work, interests and the tools behind the site.</p></section>
+<section id="skills"><div class="kicker">02 / Toolkit</div><h2>Skills &amp; technologies</h2><p class="muted">Technologies used in this portfolio.</p><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Eleventy</span><span class="chip">GitHub</span><span class="chip">Vercel</span></div></section>
+<section id="work"><div class="kicker">03 / Selected work</div><h2>Projects.</h2><div class="grid"><article class="card"><div class="preview" aria-hidden="true"><div><small>Project 01</small><strong>Satyarth<span class="dot">.</span>Dev</strong></div></div><h3>Personal portfolio</h3><p class="muted">A responsive portfolio with a modern dark interface, accessible navigation and web analytics integration.</p><div class="chips"><span class="chip">Web design</span><span class="chip">Eleventy</span></div><div class="actions"><a class="btn" href="#main">View this project ↑</a></div></article><article class="card"><div class="preview" aria-hidden="true"><div><small>Next up</small><strong>More to come.</strong></div></div><h3>Future projects</h3><p class="muted">This space is reserved for new projects as they are added.</p></article></div></section>
+<section id="contact"><div class="kicker">04 / Connect</div><h2>Find me online.</h2><div class="grid"><a class="card social" href="https://www.instagram.com/satyarthdev/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg><div><strong>Instagram</strong><span>@satyarthdev</span></div><span class="arrow" aria-hidden="true">↗</span></a><a class="card social" href="https://x.com/satyarthdev" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 3h4l12 18h-4L4 3Z M20 3 4 21"/></svg><div><strong>Twitter / X</strong><span>@satyarthdev</span></div><span class="arrow" aria-hidden="true">↗</span></a></div></section>
+<footer><span>© Satyarth Dev</span><a href="#main">Back to top ↑</a></footer>
+</main></body></html>
