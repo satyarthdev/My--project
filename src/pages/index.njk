@@ -67,6 +67,25 @@ header{background:#080b13e8}.wrap{width:min(1180px,calc(100% - 48px))}.navlinks 
 @media(max-width:360px){.wrap{width:calc(100% - 28px)}.hero h1{font-size:44px}.hero-bottom{letter-spacing:.05em}}
 @media(prefers-reduced-motion:reduce){.navlinks a:after,.tool-tile{transition:none}}
 
+
+/* Desktop and widescreen layout */
+@media (min-width: 900px){
+.wrap{width:min(1320px,calc(100% - clamp(72px,9vw,160px)))}
+nav{min-height:80px}.navlinks{gap:32px}
+.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);min-height:clamp(530px,calc(100svh - 132px),760px);padding:54px 0 42px;gap:clamp(34px,5vw,90px)}
+.hero h1{font-size:clamp(72px,7.7vw,124px);max-width:100%}.hero .lead{max-width:520px}.hero-sub{font-size:clamp(19px,1.8vw,26px)}
+.visual{width:100%;max-width:560px;min-height:0;aspect-ratio:1.1;justify-self:end;border:1px solid #b4b7ff26;border-radius:26px;background:radial-gradient(ellipse at 58% 48%,#3c3a7145,transparent 65%),linear-gradient(150deg,#1c203582,#10172450);box-shadow:0 30px 85px #0004}
+.orbit{width:82%;max-width:430px}.monogram{width:43%;max-width:230px}.tag.one{left:5%;top:13%}.tag.two{right:5%;bottom:15%}.hero-caption{bottom:5%}
+.hero-bottom{padding:20px 0}
+section:not(.hero){padding:clamp(72px,7vw,108px) 0}
+.about-grid{grid-template-columns:1.45fr 1fr;gap:24px}.about-grid .card{padding:34px}
+.tool-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.tool-tile{padding:22px}
+#work .grid{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px}#work .card{padding:30px}.preview-screen{min-height:clamp(220px,25vw,335px)}.preview-screen.is-mobile{min-height:335px;max-width:190px}.card.future{justify-content:center}
+#contact .grid{gap:24px}#contact .social{padding:30px}footer{padding:34px 0}
+}
+@media (min-width: 1500px){.hero{gap:90px}.hero h1{font-size:124px}.hero .lead{font-size:20px}.tool-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.tool-tile{padding:17px 12px;gap:9px}.tool-tile .symbol{min-width:34px;height:34px}.tool-tile b{font-size:14px}}
+@media (min-width:721px) and (max-width:899px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;min-height:530px;padding:54px 0 36px}.hero h1{font-size:clamp(53px,8vw,75px)}.visual{min-height:320px}.tool-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
